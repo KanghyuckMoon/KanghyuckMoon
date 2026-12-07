@@ -40,22 +40,87 @@ Verilog / FPGA, Embedded / AI를 공부하며 소프트웨어와 하드웨어를
 
 <!-- PROJECTS:START -->
 
-### 게임을 만들며 시작한 것들
+### 01 / 게임과 규칙 만들기
 
-- [Galaga82](https://github.com/KanghyuckMoon/Galaga82project) — 한 대가 아니라 82대를 조종하면 슈팅 게임이 어떻게 달라질지 실험했습니다.
-- [GGMALLSTAR](https://github.com/KanghyuckMoon/GGMALLSTAR) — 둘이 만든 대전 격투 게임에서 UI, 인벤토리, 맵, 캐릭터 AI를 작업했습니다.
-- [프로젝트 사하라](https://github.com/KanghyuckMoon/Main_Sahara) — 팀을 이끌며 사막에 묻힌 물건을 찾아 끌어올리는 탐색형 어드벤처를 만들었습니다.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=nYu1aA5PYQE"><img src="https://i.ytimg.com/vi/nYu1aA5PYQE/mqdefault.jpg" width="320" height="180" alt="Galaga82 플레이 영상 미리보기"></a>
+      <h4><a href="https://github.com/KanghyuckMoon/Galaga82project">Galaga82</a></h4>
+      <p><sub>01 · 2D 슈팅 · 개인</sub></p>
+      <p>82대의 기체를 한꺼번에 조종하는 슈팅 게임. 한 대를 움직이는 익숙한 규칙을 바꿔봤습니다.</p>
+      <p><code>Unity / C#</code></p>
+      <p><a href="https://github.com/KanghyuckMoon/Galaga82project"><strong>소스 · 문서 ↗</strong></a> &nbsp;·&nbsp; <a href="https://www.youtube.com/watch?v=nYu1aA5PYQE">플레이 영상 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=Sk6NfcFM9gY"><img src="https://i.ytimg.com/vi/Sk6NfcFM9gY/mqdefault.jpg" width="320" height="180" alt="GGMALLSTAR 플레이 영상 미리보기"></a>
+      <h4><a href="https://github.com/KanghyuckMoon/GGMALLSTAR">GGMALLSTAR</a></h4>
+      <p><sub>02 · 대전 격투 · 2인 팀</sub></p>
+      <p>공격해 모은 STAR로 기술이 늘어나는 격투 게임. UI, 인벤토리, 맵, 캐릭터 AI를 맡았습니다.</p>
+      <p><code>Unity / C#</code></p>
+      <p><a href="https://github.com/KanghyuckMoon/GGMALLSTAR"><strong>소스 · 문서 ↗</strong></a> &nbsp;·&nbsp; <a href="https://www.youtube.com/watch?v=Sk6NfcFM9gY">플레이 영상 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.youtube.com/watch?v=5-JIOucYxBU"><img src="https://i.ytimg.com/vi/5-JIOucYxBU/mqdefault.jpg" width="320" height="180" alt="프로젝트 사하라 플레이 영상 미리보기"></a>
+      <h4><a href="https://github.com/KanghyuckMoon/Main_Sahara">프로젝트 사하라</a></h4>
+      <p><sub>03 · 탐색 어드벤처 · 팀</sub></p>
+      <p>금속탐지기와 낚시 도구로 사막에 묻힌 것을 찾아내는 졸업작품. 팀장과 개발을 맡았습니다.</p>
+      <p><code>Unity / C#</code></p>
+      <p><a href="https://github.com/KanghyuckMoon/Main_Sahara"><strong>소스 · 문서 ↗</strong></a> &nbsp;·&nbsp; <a href="https://www.youtube.com/watch?v=5-JIOucYxBU">플레이 영상 ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KanghyuckMoon/MarkerMaker"><img src="assets/cards/marker-maker.svg" width="320" height="180" alt="마커메이커 프로젝트 표지 (실행 화면 아님)"></a>
+      <h4><a href="https://github.com/KanghyuckMoon/MarkerMaker">마커메이커</a></h4>
+      <p><sub>04 · 메트로배니아 · 팀</sub></p>
+      <p>맵에 마커를 그려 길과 물체를 만드는 게임. 마커 시스템, 맵 시스템, 맵 에디터를 작업했습니다.</p>
+      <p><code>Unity / C#</code></p>
+      <p><a href="https://github.com/KanghyuckMoon/MarkerMaker"><strong>소스 · 문서 ↗</strong></a> &nbsp;·&nbsp; <sub>프로젝트 표지</sub></p>
+    </td>
+  </tr>
+</table>
 
-### 규칙과 시스템을 직접 시험한 것들
+### 02 / 연결과 입력 다루기
 
-- [MarkerMaker](https://github.com/KanghyuckMoon/MarkerMaker) — 맵에 그린 마커로 중력이나 탄성을 바꾸는 규칙과 레벨 편집을 실험했습니다.
-- [IOGame](https://github.com/KanghyuckMoon/IOGame) — 멀티플레이에서 캐릭터를 스폰하고 이동을 동기화하는 프로토타입입니다.
-
-### 화면 밖의 입력을 다루는 요즘 작업
-
-- [AI의 보물찾기](https://github.com/KanghyuckMoon/DeepLearningProject) — 팀이 학습한 객체 탐지 모델을 ONNX로 변환해, 웹캠 결과가 Unity 게임의 정답 판정으로 이어지게 했습니다.
-- [PitchFFT](https://github.com/KanghyuckMoon/Project_Verilog_PitchFFT) — Arduino와 FPGA를 연결해 마이크 입력의 음정을 판별하는 팀 프로젝트에서 배선과 테스트벤치 검증을 맡았습니다.
-- [Project Fan](https://github.com/KanghyuckMoon/Project_Fan) — ATmega128A에서 PWM으로 서보 회전을 제어하고, 팀 모듈 사이 핀 배치를 조율했습니다.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KanghyuckMoon/IOGame"><img src="assets/cards/io-game.svg" width="320" height="180" alt="IOGame 프로젝트 표지 (실행 화면 아님)"></a>
+      <h4><a href="https://github.com/KanghyuckMoon/IOGame">IOGame</a></h4>
+      <p><sub>05 · 멀티플레이 · 프로토타입</sub></p>
+      <p>캐릭터 스폰과 입력에 따른 이동을 구현하고, 여러 플레이어에게 위치가 동기화되는 흐름을 실험했습니다.</p>
+      <p><code>Unity / C#</code></p>
+      <p><a href="https://github.com/KanghyuckMoon/IOGame"><strong>소스 · 문서 ↗</strong></a> &nbsp;·&nbsp; <sub>프로젝트 표지</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KanghyuckMoon/DeepLearningProject"><img src="assets/cards/vision-game.svg" width="320" height="180" alt="AI의 보물찾기 프로젝트 표지 (실행 화면 아님)"></a>
+      <h4><a href="https://github.com/KanghyuckMoon/DeepLearningProject">AI의 보물찾기</a></h4>
+      <p><sub>06 · 객체 탐지 게임 · 2인 팀</sub></p>
+      <p>팀의 객체 탐지 모델을 ONNX로 바꾸고, 웹캠 탐지 결과를 Unity 게임의 정답 판정에 연결했습니다.</p>
+      <p><code>Unity / ONNX</code></p>
+      <p><a href="https://github.com/KanghyuckMoon/DeepLearningProject"><strong>소스 · 문서 ↗</strong></a> &nbsp;·&nbsp; <sub>프로젝트 표지</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KanghyuckMoon/Project_Verilog_PitchFFT"><img src="assets/cards/pitch-fft.svg" width="320" height="180" alt="PitchFFT 프로젝트 표지 (실행 화면 아님)"></a>
+      <h4><a href="https://github.com/KanghyuckMoon/Project_Verilog_PitchFFT">PitchFFT</a></h4>
+      <p><sub>07 · 음정 검출 · 팀</sub></p>
+      <p>마이크 입력으로 음정을 판별하는 장치입니다. 보드 연결과 테스트벤치 검증을 맡았습니다.</p>
+      <p><code>Arduino / Verilog / FPGA</code></p>
+      <p><a href="https://github.com/KanghyuckMoon/Project_Verilog_PitchFFT"><strong>소스 · 문서 ↗</strong></a> &nbsp;·&nbsp; <sub>프로젝트 표지</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/KanghyuckMoon/Project_Fan"><img src="assets/cards/project-fan.svg" width="320" height="180" alt="Project Fan 프로젝트 표지 (실행 화면 아님)"></a>
+      <h4><a href="https://github.com/KanghyuckMoon/Project_Fan">Project Fan</a></h4>
+      <p><sub>08 · 스마트 선풍기 · 팀</sub></p>
+      <p>터치로 제어하는 스마트 선풍기. PWM 기반 서보 회전과 팀 모듈의 핀 배치를 맡았습니다.</p>
+      <p><code>C / ATmega128A / PWM</code></p>
+      <p><a href="https://github.com/KanghyuckMoon/Project_Fan"><strong>소스 · 문서 ↗</strong></a> &nbsp;·&nbsp; <sub>프로젝트 표지</sub></p>
+    </td>
+  </tr>
+</table>
 
 <!-- PROJECTS:END -->
 
