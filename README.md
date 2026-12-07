@@ -34,39 +34,29 @@ Unity와 C#을 중심으로 게임을 개발합니다.
 
 Verilog / FPGA, Embedded / AI를 공부하며 소프트웨어와 하드웨어를 함께 이해하는 개발자로 성장하고 있습니다.
 
-## Selected Projects
+## 작업 기록
 
-대표 프로젝트를 정리하고 있습니다.
+게임을 만들면서 생긴 질문을 작은 프로젝트로 직접 확인해 왔습니다. 조작감과 게임 규칙에서 출발해, 플레이어끼리 어떻게 같은 상태를 보는지, 카메라나 보드에서 받은 신호를 어떻게 게임과 연결할 수 있는지로 관심이 넓어졌습니다.
 
 <!-- PROJECTS:START -->
-<!-- 프로젝트를 갱신할 때 아래 카드의 제목, 이미지 경로, 설명, 기술, 링크를 수정하세요. docs/PROFILE_GUIDE.md 참고. -->
 
-### 01 · 준비 중
+### 게임을 만들며 시작한 것들
 
-![첫 번째 프로젝트 준비 중](assets/project-01.svg)
+- [Galaga82](https://github.com/KanghyuckMoon/Galaga82project) — 한 대가 아니라 82대를 조종하면 슈팅 게임이 어떻게 달라질지 실험했습니다.
+- [GGMALLSTAR](https://github.com/KanghyuckMoon/GGMALLSTAR) — 둘이 만든 대전 격투 게임에서 UI, 인벤토리, 맵, 캐릭터 AI를 작업했습니다.
+- [프로젝트 사하라](https://github.com/KanghyuckMoon/Main_Sahara) — 팀을 이끌며 사막에 묻힌 물건을 찾아 끌어올리는 탐색형 어드벤처를 만들었습니다.
+- [지지는 아무 생각이 없다](https://github.com/KanghyuckMoon/Zizi_Has_No_Idea) — 학교에서 만든 개인 프로젝트입니다. 저장소에서 플레이 영상을 볼 수 있습니다.
 
-프로젝트 소개와 주요 구현 내용을 준비하고 있습니다.
+### 규칙과 시스템을 직접 시험한 것들
 
-<!-- 기술: `Unity` · `C#` -->
-[공개 저장소 둘러보기 ↗](https://github.com/KanghyuckMoon?tab=repositories)
+- [MarkerMaker](https://github.com/KanghyuckMoon/MarkerMaker) — 맵에 그린 마커로 중력이나 탄성을 바꾸는 규칙과 레벨 편집을 실험했습니다.
+- [IOGame](https://github.com/KanghyuckMoon/IOGame) — 멀티플레이에서 캐릭터를 스폰하고 이동을 동기화하는 프로토타입입니다.
 
-### 02 · 준비 중
+### 화면 밖의 입력을 다루는 요즘 작업
 
-![두 번째 프로젝트 준비 중](assets/project-02.svg)
-
-프로젝트 소개와 주요 구현 내용을 준비하고 있습니다.
-
-<!-- 기술: `Unity` · `C#` -->
-[공개 저장소 둘러보기 ↗](https://github.com/KanghyuckMoon?tab=repositories)
-
-### 03 · 준비 중
-
-![세 번째 프로젝트 준비 중](assets/project-03.svg)
-
-프로젝트 소개와 주요 구현 내용을 준비하고 있습니다.
-
-<!-- 기술: `Unity` · `C#` -->
-[공개 저장소 둘러보기 ↗](https://github.com/KanghyuckMoon?tab=repositories)
+- [AI의 보물찾기](https://github.com/KanghyuckMoon/DeepLearningProject) — 팀이 학습한 객체 탐지 모델을 ONNX로 변환해, 웹캠 결과가 Unity 게임의 정답 판정으로 이어지게 했습니다.
+- [PitchFFT](https://github.com/KanghyuckMoon/Project_Verilog_PitchFFT) — Arduino와 FPGA를 연결해 마이크 입력의 음정을 판별하는 팀 프로젝트에서 배선과 테스트벤치 검증을 맡았습니다.
+- [Project Fan](https://github.com/KanghyuckMoon/Project_Fan) — ATmega128A에서 PWM으로 서보 회전을 제어하고, 팀 모듈 사이 핀 배치를 조율했습니다.
 
 <!-- PROJECTS:END -->
 
