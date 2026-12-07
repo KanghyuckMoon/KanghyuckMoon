@@ -45,7 +45,6 @@ Verilog / FPGA, Embedded / AI를 공부하며 소프트웨어와 하드웨어를
 - [Galaga82](https://github.com/KanghyuckMoon/Galaga82project) — 한 대가 아니라 82대를 조종하면 슈팅 게임이 어떻게 달라질지 실험했습니다.
 - [GGMALLSTAR](https://github.com/KanghyuckMoon/GGMALLSTAR) — 둘이 만든 대전 격투 게임에서 UI, 인벤토리, 맵, 캐릭터 AI를 작업했습니다.
 - [프로젝트 사하라](https://github.com/KanghyuckMoon/Main_Sahara) — 팀을 이끌며 사막에 묻힌 물건을 찾아 끌어올리는 탐색형 어드벤처를 만들었습니다.
-- [지지는 아무 생각이 없다](https://github.com/KanghyuckMoon/Zizi_Has_No_Idea) — 학교에서 만든 개인 프로젝트입니다. 저장소에서 플레이 영상을 볼 수 있습니다.
 
 ### 규칙과 시스템을 직접 시험한 것들
 
