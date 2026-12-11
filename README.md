@@ -1,5 +1,5 @@
-# 문강혁 · 게임 프로그래머
+[![Kanghyuck Moon, game programmer. Visit my portfolio and personal blog.](assets/profile-portfolio-banner.jpg)](https://kanghyuckmoon.github.io/)
 
-## [포트폴리오 바로 보기 ↗](https://kanghyuckmoon.github.io/portfolio/)
+Explore the games I've worked on and my technical demos, or read my personal blog about game development and what I'm learning.
 
-상용 게임에서 맡은 역할과 기여, 기술 데모, 개인 작품을 포트폴리오에서 확인할 수 있습니다.
+**[Portfolio](https://kanghyuckmoon.github.io/portfolio/)** · **[Personal Blog](https://kanghyuckmoon.github.io/blog/)**
